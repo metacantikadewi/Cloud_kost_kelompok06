@@ -109,3 +109,4 @@ Rincian: [docs/ERD.md](docs/ERD.md), [docs/ATURAN_BISNIS.md](docs/ATURAN_BISNIS.
 ## Pembagian Peran & Catatan
 - Antarmuka desktop dikembangkan menggunakan Java Swing (UI/Frontend) dan terhubung ke MySQL melalui JDBC.
 - Pastikan kredensial database lokal tetap disimpan di `db.properties` dan tidak ikut di-*commit*.
+- Gunakan `run.bat` atau `mvnw.cmd` untuk menjalankan aplikasi di lingkungan lokal.
