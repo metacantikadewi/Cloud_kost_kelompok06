@@ -105,3 +105,7 @@ Saat ini source test Java belum tersedia, jadi `mvn test` bukan bukti bahwa selu
 - Artefak akademik yang membutuhkan data tim atau template kampus (misalnya proposal, laporan, video demo, dan identitas anggota) harus dilengkapi terpisah.
 
 Rincian: [docs/ERD.md](docs/ERD.md), [docs/ATURAN_BISNIS.md](docs/ATURAN_BISNIS.md), [docs/KETERBATASAN.md](docs/KETERBATASAN.md), dan [docs/PENGUJIAN.md](docs/PENGUJIAN.md).
+
+## Pembagian Peran & Catatan
+- Antarmuka desktop dikembangkan menggunakan Java Swing (UI/Frontend) dan terhubung ke MySQL melalui JDBC.
+- Pastikan kredensial database lokal tetap disimpan di `db.properties` dan tidak ikut di-*commit*.
