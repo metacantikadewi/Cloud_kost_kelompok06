@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/cloud_kos?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Jakarta
+db.username=
+db.password=
